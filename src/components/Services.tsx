@@ -30,7 +30,7 @@ export default function Services({ cargoImg, onRequestQuote }: ServicesProps) {
       {/* Background Image with elegant dark green overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src={cargoImg}
+          src="./ship.jpg"
           alt="Cargo vessel"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover  scale-105"

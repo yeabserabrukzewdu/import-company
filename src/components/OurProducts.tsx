@@ -51,6 +51,12 @@ export default function OurProducts({ onSelectProduct }: OurProductsProps) {
     }
   };
 
+  const productImages: Record<string, string> = {
+    coffee: '/Coffee.webp',
+    livestock: '/livestock.jpg',
+    fruits: '/fruit.jpg'
+  };
+
   return (
     <section id="products" className="py-24 bg-white relative">
       <div className="absolute top-0 right-0 w-80 h-80 bg-brand-gold/5 rounded-full blur-3xl pointer-events-none" />
@@ -84,8 +90,8 @@ export default function OurProducts({ onSelectProduct }: OurProductsProps) {
               {/* Product Card Image Container */}
               <div className="relative h-64 overflow-hidden shrink-0">
                 <img
-                  src={product.image}
-                  alt={product.name}
+                  src={productImages[product.id] ?? product.image}
+                  alt={`${product.name} image`}
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                 />

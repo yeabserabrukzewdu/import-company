@@ -161,7 +161,7 @@ export default function Hero({ onExploreCategory, onRequestQuote, coffeeImg, liv
                   onClick={() => onExploreCategory('fruits')}
                 >
                   <img
-                    src={fruitsImg}
+                    src="./fruit.jpg"
                     alt="Ethiopian fruits"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-700 ease-out"
@@ -180,7 +180,7 @@ export default function Hero({ onExploreCategory, onRequestQuote, coffeeImg, liv
                   onClick={() => onExploreCategory('coffee')}
                 >
                   <img
-                    src={coffeeImg}
+                    src="./Coffee.webp"
                     alt="Ethiopian coffee beans"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-700 ease-out"
@@ -199,7 +199,7 @@ export default function Hero({ onExploreCategory, onRequestQuote, coffeeImg, liv
                   onClick={() => onExploreCategory('livestock')}
                 >
                   <img
-                    src={livestockImg}
+                    src="./livestock.jpg"
                     alt="Ethiopian livestock"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
